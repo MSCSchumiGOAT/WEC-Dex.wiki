@@ -1,1 +1,1 @@
-Endurance Dex Privacy Policy!
+WEC Dex Privacy Policy
